@@ -5,3 +5,5 @@ src/main
 tempCodeRunnerFile.rs
 CLang/main
 .vscode/extensions.json
+main.exe
+main.pdb
